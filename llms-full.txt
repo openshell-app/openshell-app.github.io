@@ -1,0 +1,720 @@
+# Classic Menu Notes: all guides
+
+# Open-Shell: the free classic Start menu for Windows 11, 10, 8 and 7
+
+URL: https://openshell-app.github.io/index.html
+Updated: 2026-11-30
+
+Open-Shell is a free, open source program that brings a classic Start menu back to Windows. This guide explains what the project ships, how it behaves on Windows 11, where to get the official installer and what to do when a Windows update gets in the way.
+
+## Key facts
+
+- Price: Free, open source
+- Windows: 11, 10, 8.1, 8, 7
+- Origin: Fork of Classic Shell
+- Menu styles: Classic, two column, Windows 7
+- Extras: Explorer toolbar and status bar
+- Checked: 2026-11-30
+
+Open-Shell is a free, open source collection of Windows utilities whose main part is a classic style Start menu for Windows 7, 8, 8.1, 10 and 11. It continues Classic Shell, the program Ivo Beltchev stopped developing, and adds an Explorer toolbar and status bar. There is no paid edition and no trial; the installer is published on the project's GitHub page.
+
+## What the program is
+
+Open-Shell is a community maintained continuation of Classic Shell. When the original author ended development, volunteers picked up the source code, renamed it and kept releasing builds so the classic menu keeps working on newer versions of Windows. The project describes itself as a set of utilities that bring older Windows features back, and the Start menu is the part nearly everyone installs it for.
+The menu can look like the single column menu of Windows 2000 and XP, a two column layout, or the Windows 7 menu with a search box at the bottom. You pick the style once, then adjust skins, the Start button image and what each item does. Read the [full review](review.html) for the strengths and the limits before you install it.
+
+## What is in the installer
+
+The project page lists five features. Not every one applies to every version of Windows, and the installer lets you leave out the parts you do not want.
+- Classic style Start menu for Windows 7, 8, 8.1, 10 and 11
+- A toolbar for Windows Explorer
+- An Explorer status bar that shows file size and free disk space
+- The classic copy dialog, on Windows 7 only
+- A title bar and status bar for Internet Explorer
+
+## Pages in this guide
+
+- Review: What the menu does well, what it does not do, and a score.
+- Windows 11 setup: Install, pick a style, move the Start button to the left and keep the new menu one click away.
+- Customize: Skins, a custom Start button image and saving your settings to a file.
+- Free and safe?: The licence, where the official builds come from and why that matters.
+- Fixes: What to do when the menu stops opening after a Windows update.
+- Compare: A side by side with StartAllBack and a list of other options.
+
+## How it behaves on Windows 11
+
+On Windows 11 the program does not delete the new Start menu. It takes over the Start button and the Windows key, and the Windows menu stays reachable with a modifier, Shift plus click by default. Windows 11 centres the taskbar, so most people also switch the taskbar alignment to the left in Windows Settings. The [Windows 11 setup guide](classic-start-menu-windows-11.html) walks through each step with the real setting names.
+Release 4.4.190 added support for the Windows 11 Start button, and later builds fixed problems that appeared after Windows 11 updates. Keep the program current, because large Windows updates are the usual reason a shell add on misbehaves.
+
+## Cost and licence
+
+There is nothing to buy. The source code is public on GitHub under an open source licence, and the builds are free for home and business use. Download only from the project's own GitHub releases, since rehosted copies on download portals can bundle extra software. The page on [whether it is free and safe](is-it-safe.html) explains how to tell the official installer apart.
+
+> The Start menu you already know, on the Windows you have now.
+Free, open source, and out of the way when you do not need it.
+
+## Where to start
+
+If you only want the installer, the [download page](download.html) lists the current build, the components and four install steps. If you are still deciding whether a free community project is the right fit, compare it with the paid tools on the [alternatives page](alternatives.html).
+
+
+## FAQ
+
+**What is Open-Shell?**
+
+It is a free, open source program that adds a classic Start menu to Windows 7, 8, 8.1, 10 and 11. It is the community continuation of Classic Shell. It also includes an Explorer toolbar and status bar.
+
+**Is Open-Shell the same as Classic Shell?**
+
+It is built from the Classic Shell source code, which its original author released when he stopped working on it. Volunteers renamed the project and kept updating it. Settings and menu styles will look familiar to former Classic Shell users.
+
+**Does it cost anything?**
+
+No. There is no paid edition, no trial period and no account. The project publishes the installer on GitHub for free.
+
+**Does it remove the Windows 11 Start menu?**
+
+No. It intercepts the Start button and the Windows key, and you can still open the Windows menu with Shift plus click or Shift plus the Windows key, depending on your settings. Uninstalling the program restores the normal behaviour.
+
+**Where do I get help?**
+
+The project page points to GitHub issues for bug reports, GitHub Discussions for questions, and a Gitter room and a Discord server for chat. There is no paid support desk.
+
+## Sources
+
+- [Open-Shell project home page: features, downloads and help channels](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Open-Shell review: a free classic Start menu that still earns its place
+
+URL: https://openshell-app.github.io/review.html
+Updated: 2026-11-30
+
+This Open-Shell review looks at what the free classic Start menu does on Windows 11 and 10, how far you can customize it, and where a volunteer project falls short of the paid tools.
+
+## Key facts
+
+- Score: 8.4 / 10
+- Price: Free, open source
+- Best for: Classic menu on Windows 10 and 11
+- Menu styles: 3
+- Taskbar rework: No, menu focused
+- Support: GitHub, Discord, Gitter
+- Checked: 2026-11-30
+
+Open-Shell scores 8.4 out of 10 in this review. It gives Windows 11 and 10 a fast, deeply configurable classic Start menu for free, with three styles, many skins and a custom Start button. It does not rebuild the Windows 11 taskbar, and support comes from volunteers, so fixes after a Windows update can take time.
+
+## Verdict (8.4/10)
+
+If you want a classic Start menu and nothing else, install this first. It is free, it has more settings than most people will ever touch, and it uninstalls cleanly. Look at a paid tool only if you also want the old taskbar and Explorer back as one package, or if you need someone to answer a support ticket.
+
+## What this review covers
+
+The aim of this Open-Shell review is simple: say what the program does, what it does not do, and who should pick something else. It is based on the project's own page and release notes, not on benchmarks. The project lists a classic Start menu for Windows 7 through 11, an Explorer toolbar, an Explorer status bar with file size and free space, a classic copy dialog for Windows 7, and bars for Internet Explorer.
+For most readers in 2026 only the first item matters. Windows 11 moved the Start menu to the centre and replaced the folder style program list with pinned tiles and a recommendations area. The program puts the cascading list back.
+
+## The Start menu
+
+You choose one of three styles on the Start Menu Style tab: Classic, a single column list; Classic with two columns, which adds a column of links such as Documents and Control Panel; and Windows 7 style, with a search box and a right column of shortcuts. Each item can be shown as a link, shown as a menu, or hidden, and you can add your own items.
+Search works from the menu itself and finds programs, settings and files. Release notes for 4.4.198 mention a fix for search picking the wrong result before the program list finished loading, which tells you the feature is still maintained.
+
+## Customization
+
+Skins change the look of the menu; the set includes Windows Aero, Metro, Midnight, Windows 8, Immersive and Classic, with options per skin such as icon size and font. The Start button can be replaced with your own image. Settings can be exported to an XML file and loaded on another PC. The [customization guide](customize-start-menu.html) covers each of these with the setting names.
+
+## Limits
+
+It is a menu replacement, not a full shell rebuild. On Windows 11 the taskbar keeps its own layout, so if you want the Windows 10 taskbar back you need a different tool; the [StartAllBack comparison](vs-startallback.html) shows where that line falls.
+Large Windows feature updates sometimes change the shell and break add ons. Volunteers then have to catch up, and there is no company behind the project that owes you a date. Our page on [the menu not working after an update](not-working.html) lists the usual fixes.
+
+## Pros and cons
+
+Pros:
+- Free and open source, no paid edition
+- Three menu styles that match older Windows
+- Skins, custom Start button and per item control
+- Settings export to XML for other PCs
+- Windows menu still one modifier away
+Cons:
+- Does not restore the classic Windows 11 taskbar
+- Volunteer support, no service level
+- Windows updates can break it until a new build ships
+- Some extras only matter on old Windows or Internet Explorer
+- Settings window is dense for new users
+
+## Who it suits
+
+It suits people who moved to Windows 11 or 10 and still think in folders, office PCs where staff are used to the Windows 7 menu, and anyone who wants the Windows key to open a plain list of programs. People who want a polished, supported product with taskbar and Explorer changes should compare paid options first. When you are ready, the [download page](download.html) shows which installer file to take.
+
+
+## FAQ
+
+**Is Open-Shell good on Windows 11?**
+
+Yes for the Start menu itself. It replaces what the Start button and Windows key open, and the Windows 11 menu stays available with a modifier. It does not move or restyle the Windows 11 taskbar beyond its own settings.
+
+**Is it better than Classic Shell?**
+
+It is the same code base, kept up to date. Classic Shell stopped receiving updates, while this project still ships fixes for new Windows builds. On current Windows it is the version to use.
+
+**Does it slow Windows down?**
+
+The project does not publish performance figures, and this guide has not measured any. It is a small menu program that runs alongside Explorer. If you notice a problem, you can exit it from the Start button's context menu and compare.
+
+**Can I go back to the normal Start menu?**
+
+Yes. Shift plus click on the Start button opens the Windows menu by default, and uninstalling the program from Installed apps restores everything. Your Windows pins are not deleted.
+
+**What score does it get here?**
+
+It gets 8.4 out of 10. It loses points for leaving the Windows 11 taskbar alone and for depending on volunteers after Windows updates, not for the quality of the menu itself.
+
+## Sources
+
+- [Open-Shell project home page: feature list and help channels](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Open-Shell download: the official free installer and what it installs
+
+URL: https://openshell-app.github.io/download.html
+Updated: 2026-11-30
+
+The Open-Shell download is a free installer published on the project's GitHub releases page. This page explains which file to take, what you get, and how to install it in four steps.
+
+## Key facts
+
+- Price: Free, no trial, no key
+- Newest tag: 4.4.198
+- Installer: OpenShellSetup .exe, about 8 MB
+- Windows: 11, 10, 8.1, 8, 7
+- Also: Nightly builds, winget
+- Checked: 2026-11-30
+
+Download Open-Shell from the project's GitHub releases page, which the official site links as the latest stable version. The file is an OpenShellSetup .exe of about 8 MB that installs on Windows 7 through 11. It is free with no trial, key or account.
+
+## What you get
+
+The Open-Shell download is a single setup program. It installs the classic Start menu and, if you leave them selected, the Explorer and Internet Explorer add ons. Everything is free; there is no edition to upgrade to later.
+The project site links two channels: the latest stable version and the latest nightly build. Stable is the right choice for almost everyone. Nightly builds contain the newest fixes but have had less testing, so use one only when a release note or a maintainer on GitHub says it fixes your problem.
+
+## Current build
+
+The newest tag listed by release trackers when we checked is 4.4.198. Its notes list two fixes: the open and save file dialog getting stuck after a Windows 11 update, and search selecting the wrong item before the program list finished loading. Some listings marked 4.4.198 as a prerelease, so check the label on the GitHub page. If it says Pre release and you want stable, take the release below it. Version 4.4.196 added ARM64 support, and 4.4.190 added support for the Windows 11 Start button.
+The project's own page does not state the installer size. Download mirrors put it at about 8 MB.
+| Item | Value |
+|---|---|
+| Installer name | OpenShellSetup_4_4_198.exe (newest tag) |
+| Size | About 8 MB |
+| Windows | 11, 10, 8.1, 8, 7 |
+| Licence | Open source, free |
+| winget ID | Open-Shell.Open-Shell-Menu |
+
+## Install in four steps
+
+1. Open the releases page: Use the button on this page to reach the official GitHub release and take the OpenShellSetup .exe from the Assets list. Ignore the source code archives and the symbols file unless you are a developer.
+2. Run the setup: Accept the licence and choose components. Open-Shell Menu is the Start menu. Classic Explorer and Classic IE are optional; leave out what you do not need.
+3. Open the settings: After setup, click the Start button. The settings window opens the first time so you can pick Classic, Classic with two columns or Windows 7 style.
+4. Adjust Windows 11: On Windows 11, move the taskbar to the left in Windows Settings so the button sits in the corner. The [Windows 11 setup guide](classic-start-menu-windows-11.html) has the details.
+
+## Licence and terms
+
+There are no trial or licence terms to track. The code is open source and the builds are free. There is also no refund policy because there is nothing to pay for. If someone asks you for money or a key for this program, you are not on the official site; the page on [whether it is free and safe](is-it-safe.html) explains how to spot a repackaged copy.
+
+## Language files
+
+The installer is in English. The project offers a language DLL as a temporary translation fix. Place the DLL in the program's install folder or in %ALLUSERSPROFILE%\Open-Shell\Languages, then restart the menu.
+
+
+## FAQ
+
+**Is the Open-Shell download free?**
+
+Yes. The installer on GitHub is free, needs no key and has no time limit. There is no paid version.
+
+**Which file do I download?**
+
+Take the file named OpenShellSetup followed by the version number, ending in .exe. The source code archives and the symbols archive are for developers.
+
+**Stable or nightly?**
+
+Use stable unless a maintainer tells you a nightly build fixes a bug you have. Nightly builds are newer but less tested. The project site links both.
+
+**Can I install it with winget?**
+
+Yes. The package ID is Open-Shell.Open-Shell-Menu, so winget install Open-Shell.Open-Shell-Menu installs it from an elevated terminal. The package points to the same GitHub release.
+
+**What if the menu breaks after installing?**
+
+Exit the menu from the Start button's context menu, then check the [fixes page](not-working.html). Most problems after a Windows update are solved by installing the newest build.
+
+## Sources
+
+- [Open-Shell project home page: stable and nightly download links, language DLL](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# How to get the classic Start menu on Windows 11 with Open-Shell
+
+URL: https://openshell-app.github.io/classic-start-menu-windows-11.html
+Updated: 2026-11-30
+
+To get a classic Start menu on Windows 11, install Open-Shell, choose a menu style and move the taskbar to the left. This guide gives the steps with the actual setting names.
+
+## Key facts
+
+- Time: About 5 minutes
+- Cost: Free
+- Settings app: Open-Shell Menu Settings
+- Styles: Classic, two columns, Windows 7
+- Windows menu: Shift plus click
+- Checked: 2026-11-30
+
+Install the free program, open Open-Shell Menu Settings, pick Classic, Classic with two columns or Windows 7 style on the Start Menu Style tab, and click OK. Then set Windows Settings, Personalization, Taskbar, Taskbar behaviors, Taskbar alignment to Left so the button sits in the corner. The Windows 11 menu stays available with Shift plus click.
+
+## Before you start
+
+A classic Start menu on Windows 11 takes about five minutes to set up. You need an administrator account to install, and you should be on a current build of the program, because the Windows 11 Start button is only supported from release 4.4.190 onward. If you have not downloaded it yet, the [download page](download.html) shows which file to take.
+Nothing in this guide removes Windows features. Every change can be undone by uninstalling the program or by changing the taskbar alignment back.
+
+## Steps
+
+1. Install the menu: Run the OpenShellSetup .exe and keep Open-Shell Menu selected. Classic Explorer and Classic IE are optional.
+2. Open the settings: Click the Start button once; the first time, the settings window opens by itself. Later, search for Open-Shell Menu Settings, or right click the Start button and choose Settings.
+3. Pick a style: On the Start Menu Style tab choose Classic, Classic with two columns or Windows 7 style. Windows 7 style is closest to what most people remember.
+4. Decide what the keys open: Tick Show all settings at the top, then open the Controls tab. Set what Left click, Shift plus click, the Windows Key and Shift plus Win open: the classic menu or the Windows Start menu.
+5. Replace the Start button: On the Start Menu Style tab, tick Replace Start button and choose the Aero or Classic button, or a custom image. Our [customization guide](customize-start-menu.html) explains custom images.
+6. Move the taskbar left: Open Windows Settings, Personalization, Taskbar, Taskbar behaviors and set Taskbar alignment to Left. The new button then sits in the bottom left corner where the old one was.
+7. Save: Click OK. Press the Windows key to check that the classic menu opens.
+
+## Keeping the Windows 11 menu
+
+You do not lose the new menu. With the default controls, Shift plus click on the Start button and Shift plus the Windows key open the Windows 11 Start menu, so pinned apps and recommendations are still there when you want them. If you prefer the reverse, swap the actions on the Controls tab.
+
+## After a Windows update
+
+Large Windows 11 updates change parts of the shell. If the classic menu stops opening or the button looks wrong after one, install the newest build of the program first; for example, release 4.4.198 fixed a stuck open and save dialog that followed a Windows 11 update. The page on [the menu not working](not-working.html) has the rest of the checklist.
+
+## Is this the right tool for you
+
+This setup gives you the menu, not the whole Windows 10 desktop. The taskbar keeps its Windows 11 behaviour apart from alignment and a few appearance options. If the menu alone is what you miss, it is a good fit; the [review](review.html) weighs it against tools that also rework the taskbar.
+
+
+## FAQ
+
+**Can I get the Windows 10 Start menu back on Windows 11?**
+
+Not the tile menu itself, but the Windows 7 style menu gives you a list of programs, a search box and shortcuts on the right. That is what most people mean by the classic menu. The program is free.
+
+**Why is the Start button still in the middle?**
+
+Windows 11 centres taskbar icons by default. Set Taskbar alignment to Left under Personalization, Taskbar, Taskbar behaviors in Windows Settings. The button then moves to the corner.
+
+**How do I open the normal Windows 11 Start menu?**
+
+Hold Shift and click the Start button, or press Shift plus the Windows key. You can change those actions on the Controls tab after ticking Show all settings.
+
+**Do I need to sign in or register?**
+
+No. The program has no account, no registration and no licence key. Install it and it works.
+
+**Will it survive Windows updates?**
+
+Usually, but large feature updates can break it until the project ships a new build. Keep the program updated and check the GitHub releases after a major Windows update.
+
+## Sources
+
+- [Open-Shell project home page: Start menu support for Windows 7 to 11](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Customize Open-Shell: skins, Start button image and backup of settings
+
+URL: https://openshell-app.github.io/customize-start-menu.html
+Updated: 2026-11-30
+
+You can customize Open-Shell's Start menu with skins, a custom Start button image and per item settings, then save everything to an XML file. This guide covers each option and where it lives.
+
+## Key facts
+
+- Where: Open-Shell Menu Settings
+- Skins: Aero, Metro, Midnight, Windows 8 and more
+- Start button: Aero, Classic or custom image
+- Backup: Save to XML file
+- Reset: Reset all settings
+- Checked: 2026-11-30
+
+Open Open-Shell Menu Settings and tick Show all settings. The Skin tab changes the menu's look, Replace Start button on the Start Menu Style tab sets a custom button image, and the Customize Start Menu tab controls each item. The Backup button saves all settings to an XML file you can load on another PC.
+
+## Where the settings are
+
+Every way to customize Open-Shell is in one window, Open-Shell Menu Settings. Search for that name, or right click the Start button and choose Settings. At first only a few tabs show. Tick Show all settings at the top to reveal the rest, including Controls, Menu Look, Skin, Main Menu, Search Box and Language.
+If you have not installed the program yet, start with the [download page](download.html).
+
+## Change the skin
+
+1. Open the Skin tab: In Open-Shell Menu Settings, open the Skin tab.
+2. Pick a skin: Choose from the list, which includes Windows Aero, Metro, Midnight, Windows 8, Immersive, Metallic and Classic. The list depends on the menu style you chose.
+3. Set skin options: Below the list, tick the options the skin offers, such as large icons, transparency or a user picture.
+4. Apply: Click OK and open the menu to see the result.
+
+## Use a custom Start button
+
+On the Start Menu Style tab, tick Replace Start button, then choose Aero, Classic or Custom. For Custom, click Pick image and select a PNG or BMP file. The project site links a guide on custom Start buttons from the old Classic Shell site, which explains how a button image holds the normal, hover and pressed states stacked in one file.
+On Windows 11 the button looks best with the taskbar aligned to the left; the [Windows 11 setup guide](classic-start-menu-windows-11.html) covers that step.
+
+## Edit the menu items
+
+The Customize Start Menu tab lists every entry, such as Documents, Control Panel, Run and Shutdown. For each one you can choose Display as a link, Display as a menu or Don't display this item. Showing Control Panel as a menu, for example, turns it into a cascading list of applets. On the Windows 7 style the right column has its own list on the same tab.
+
+## Save and restore your settings
+
+1. Click the Backup button at the bottom of the settings window.
+2. Choose Save to XML File and store the file somewhere safe, such as a cloud folder.
+3. On another PC, or after a reinstall, click Backup and choose Load from XML File.
+4. If something looks broken, Backup also offers Reset all settings to return to the defaults.
+Saving an XML file before a major Windows update takes seconds and makes recovery quick if the menu needs a reinstall. The [fixes page](not-working.html) uses this file in its checklist.
+
+
+## FAQ
+
+**How do I change the Open-Shell skin?**
+
+Open Open-Shell Menu Settings, go to the Skin tab and choose a skin from the list. Options for that skin appear below it. Click OK to apply.
+
+**Why do I see only a few settings tabs?**
+
+The window starts in a short view. Tick Show all settings at the top and the full set of tabs appears, including Controls and Menu Look.
+
+**Can I use my own Start button image?**
+
+Yes. Tick Replace Start button on the Start Menu Style tab, choose Custom and pick an image file. The project links a guide on making button images that contain the normal, hover and pressed states.
+
+**How do I copy my settings to another PC?**
+
+Click Backup, choose Save to XML File, and copy that file to the other PC. There, use Backup and Load from XML File after installing the program.
+
+**How do I undo all my changes?**
+
+Click Backup and choose Reset all settings. The menu returns to its defaults without a reinstall.
+
+## Sources
+
+- [Open-Shell project home page: skinning and custom Start button guides](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Is Open-Shell safe and free? Licence, official builds and what to avoid
+
+URL: https://openshell-app.github.io/is-it-safe.html
+Updated: 2026-11-30
+
+Is Open-Shell safe? The official build is free, open source and published on GitHub by the project itself. The risk is copies from other sites, not the program.
+
+## Key facts
+
+- Price: Free for home and business
+- Source code: Public on GitHub
+- Official builds: GitHub releases
+- Paid edition: None
+- Support: Volunteers
+- Checked: 2026-11-30
+
+Yes, Open-Shell is safe when you install the official build from the project's GitHub releases, and it is free with no paid edition. Its source code is public, so anyone can read what it does. Avoid copies from download portals, which may wrap the installer with extra offers.
+
+## Is it really free
+
+Is Open-Shell safe and free is the most common question about it, and the free part is simple. There is no paid edition, no trial and no key. The project is a volunteer continuation of Classic Shell, whose author released the code before he stopped development, and the source is public on GitHub. Home and business users pay nothing.
+Because there is nothing to buy, there is also no refund or cancellation policy to read. If a site charges for it, you are not on the official site.
+
+## Why the official build is the safe one
+
+The project's own site links the latest stable version and the latest nightly build, both hosted on GitHub. Installing from there means you get exactly what the maintainers published. Third party download portals sometimes repackage free programs in their own installers with toolbars or other offers. You do not need them; the official file is small and free.
+Signs you are on the wrong site: an installer name that is not OpenShellSetup with a version number, a download manager that starts instead of the file, or any request for payment or a licence code. The [download page](download.html) explains the right file.
+
+## What it changes in Windows
+
+The program hooks the Start button and the Windows key so they open its menu, and the optional parts add a toolbar and status bar to Explorer. It does not replace Windows system files. You can exit it from the Start button's context menu, and uninstalling it from Installed apps returns the default menu.
+Like any shell add on, it can conflict with a large Windows update until a fixed build ships. That is an inconvenience rather than a security issue, and the project's release notes show fixes for such cases.
+
+## What free does not include
+
+- No support contract; help comes from GitHub issues, Discussions, Gitter and Discord
+- No guaranteed date for fixes after a Windows update
+- Translations are partial; a language DLL is offered as a stopgap
+- No taskbar rebuild on Windows 11
+If those gaps matter for your situation, the paid tools on the [alternatives page](alternatives.html) come with a company behind them. For everyone else, the [review](review.html) explains why the free menu is still a strong pick.
+
+
+## FAQ
+
+**Is Open-Shell a virus?**
+
+The official build from the project's GitHub releases is an open source program whose code anyone can inspect. Problems usually come from repackaged copies on other sites. Download only from the official releases.
+
+**Is it free for business use?**
+
+Yes. There is no paid or business edition, and the open source licence allows use at work. Companies that need guaranteed support should note that help comes from volunteers.
+
+**Does it collect data?**
+
+The project does not describe any data collection, and it has no account or sign in. The source code is public if your IT team wants to check.
+
+**Is there a refund policy?**
+
+No, because nothing is sold. If someone charged you for this program, you bought it from a third party, and any refund is between you and that seller.
+
+**Is Classic Shell still safe to use?**
+
+Classic Shell no longer receives updates, so it may not work well on new Windows builds. Its continuation is the maintained version and installs the same way.
+
+## Sources
+
+- [Open-Shell project home page: origin, downloads and help channels](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Open-Shell not working after a Windows update: fixes that usually help
+
+URL: https://openshell-app.github.io/not-working.html
+Updated: 2026-11-30
+
+When Open-Shell is not working after a Windows update, the menu may not open, the Start button may look wrong, or dialogs may hang. These are the fixes to try, in order.
+
+## Key facts
+
+- First fix: Install the newest build
+- Dialog freeze fix: In 4.4.198 notes
+- Reset: Backup, Reset all settings
+- Uninstall: Settings, Apps, Installed apps
+- Report bugs: GitHub issues
+- Checked: 2026-11-30
+
+If Open-Shell is not working after a Windows update, install the newest build from the project's GitHub releases first, since fixes for Windows changes ship there. If that does not help, check the Controls settings, reset all settings, or uninstall and reinstall. Report what is still broken on the project's GitHub issues page.
+
+## Why updates break it
+
+Open-Shell not working after a Windows update is the problem people search for most. The program attaches to the Start button, the taskbar and Explorer, and Microsoft changes those parts in feature updates without notice to third party developers. The project then has to adapt. Its release notes show this cycle: 4.4.190 added support for the Windows 11 Start button, and 4.4.198 fixed the open and save file dialog getting stuck after a Windows 11 update.
+
+## Fixes to try, in order
+
+1. Install the newest build: Download the latest release and run it over the existing install. Your settings are kept. The [download page](download.html) shows which file to take.
+2. Restart Explorer: Open Task Manager, find Windows Explorer, right click it and choose Restart. The menu reloads with it.
+3. Check the controls: Open Open-Shell Menu Settings, tick Show all settings, open the Controls tab and confirm the Windows Key and Left click still open the classic menu.
+4. Reset settings: Click Backup and choose Reset all settings. Reload a saved XML file afterwards if you have one; the [customization guide](customize-start-menu.html) explains how to save one.
+5. Try the nightly build: If a maintainer says a fix is in the nightly build, install it from the link on the project site.
+6. Uninstall and reinstall: Remove it from Settings, Apps, Installed apps, restart, then install the newest build fresh.
+
+## Specific symptoms
+
+| Symptom | What to try |
+|---|---|
+| Menu does not open with the Windows key | Controls tab, check Windows Key action; update the build |
+| Open or save dialog freezes | Update to 4.4.198 or newer |
+| Search picks the wrong program | Fixed in 4.4.198 notes; update |
+| Start button image wrong or missing | Untick and tick Replace Start button; pick the image again |
+| Menu text not in your language | Install the language DLL from the project site |
+| Nothing helps | Uninstall, report on GitHub issues |
+
+## Where to report a bug
+
+The project site lists four channels: Report an issue on GitHub for bugs, GitHub Discussions for questions, a Gitter room and a Discord server. Before opening an issue, search for the Windows build number you are on; someone has often already reported it. Include the program version, your Windows version and build, and the steps that cause the problem.
+
+## If you need the normal menu now
+
+Right click the Start button and choose Exit to stop the program for this session, or hold Shift and click Start to open the Windows menu. If you decide the upkeep is not worth it, the [alternatives page](alternatives.html) lists paid tools with vendor support. Our note on [whether the program is safe](is-it-safe.html) explains why updates break it without being a security problem.
+
+
+## FAQ
+
+**Why did Open-Shell stop working after a Windows update?**
+
+Windows feature updates change the Start button, taskbar and Explorer that the program attaches to. Until the project adapts, parts may fail. Installing the newest build is the first fix to try.
+
+**How do I uninstall Open-Shell?**
+
+Open Windows Settings, Apps, Installed apps, find the program and choose Uninstall. On older Windows use Programs and Features in Control Panel. Restart afterwards to restore the default menu.
+
+**Will reinstalling delete my settings?**
+
+Installing a newer build over the old one keeps settings. A full uninstall may not, so save an XML file with Backup first and load it after reinstalling.
+
+**The menu opens but search is wrong. What helps?**
+
+Release notes for 4.4.198 list a fix for search selecting the wrong item before programs finish loading. Update to that build or newer.
+
+**Where can I ask for help?**
+
+Use GitHub Discussions for questions and GitHub issues for bugs. The project also has a Gitter room and a Discord server, linked from its site.
+
+## Sources
+
+- [Open-Shell project home page: nightly build, help and issue channels](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Open-Shell vs StartAllBack: free classic menu or paid full desktop rework
+
+URL: https://openshell-app.github.io/vs-startallback.html
+Updated: 2026-11-30
+
+Open-Shell vs StartAllBack comes down to scope and cost. One is a free menu replacement run by volunteers; the other is a paid program that also reworks the Windows 11 taskbar and Explorer.
+
+## Key facts
+
+- Open-Shell price: Free
+- StartAllBack price: Paid, see vendor site
+- Taskbar rework: StartAllBack only
+- Windows 7 to 10: Open-Shell only
+- Support: Volunteers vs a vendor
+- Checked: 2026-11-30
+
+Choose Open-Shell if you want a free classic Start menu and are happy with the Windows 11 taskbar as it is. Choose StartAllBack if you want the Windows 7 or 10 style taskbar and Explorer back as well and are willing to pay for a licence. We did not check StartAllBack's price; see its own site.
+
+## The short answer
+
+In Open-Shell vs StartAllBack, the free program focuses on the Start menu and runs on Windows 7 through 11. StartAllBack targets Windows 11 and changes more of the desktop: the menu, the taskbar and parts of File Explorer, in one paid package with a trial. If only the menu bothers you, the free option covers it. If the centred taskbar and the new Explorer bother you too, the paid tool does more in one place.
+
+## Side by side
+
+|  | Open-Shell | StartAllBack |
+|---|---|---|
+| Price | Free, open source | Paid licence; check its site |
+| Windows versions | 7, 8, 8.1, 10, 11 | Windows 11 |
+| Classic Start menu | Yes, three styles | Yes |
+| Taskbar layout | Left as Windows draws it | Restyled to older layouts |
+| Explorer changes | Toolbar and status bar | Yes, restores older look |
+| Support | GitHub, Discord, Gitter | Vendor |
+| Source code | Public | Closed |
+The StartAllBack rows are a general description of the product's scope. We did not fetch its pages for this guide, so check prices, trial length and current features on its own site before you decide.
+
+## The Start menu itself
+
+Both give you a menu that lists programs in folders. The free program offers three styles, a wide set of skins, per item control and a settings export to XML. For a menu only comparison, it is hard to beat at no cost; the [review](review.html) covers what it can and cannot do in more depth.
+
+## The taskbar and Explorer
+
+This is where they differ most. Windows 11 changed the taskbar: icons are centred, and some older options were removed. The free program lets you align the button and restyle its own menu, but it does not bring back the Windows 10 taskbar. StartAllBack is built around doing that. If you want the full older desktop, a paid tool or a free project such as ExplorerPatcher is the way to go; both are on the [alternatives page](alternatives.html).
+
+## Which to pick
+
+- Pick the free program for a classic menu on Windows 10 or 11 at no cost
+- Pick it for Windows 7 or 8 machines, which StartAllBack does not target
+- Pick StartAllBack for Windows 11 taskbar and Explorer changes in one tool
+- Pick StartAllBack if you want a vendor to contact for support
+
+
+## FAQ
+
+**Is Open-Shell better than StartAllBack?**
+
+For a free classic Start menu, yes. For a complete Windows 11 desktop rework including the taskbar and Explorer, StartAllBack does more. It depends on what you want changed.
+
+**Is StartAllBack free?**
+
+No. It is a paid program with a trial period. We did not check its current price; see its official site.
+
+**Can I use both at once?**
+
+Running two tools that both take over the Start button is likely to cause conflicts. Pick one, and uninstall the other before installing it.
+
+**Which works on Windows 10?**
+
+The free program supports Windows 10 and older. StartAllBack is aimed at Windows 11; its developer has a separate older product for Windows 10.
+
+**Does either change system files?**
+
+Both hook into the Windows shell rather than replacing system files, as far as their descriptions go. Uninstalling either returns Windows to its default look.
+
+## Sources
+
+- [Open-Shell project home page: feature list and supported Windows versions](https://open-shell.github.io/Open-Shell-Menu/)
+
+
+---
+
+# Open-Shell alternatives: other ways to get a classic Start menu or taskbar
+
+URL: https://openshell-app.github.io/alternatives.html
+Updated: 2026-11-30
+
+The best Open-Shell alternatives depend on what you miss: just the Start menu, the whole Windows 10 taskbar, or a supported commercial product. Here are six options and who each suits.
+
+## Key facts
+
+- Options listed: 6
+- Free: ExplorerPatcher, Windhawk, RetroBar
+- Paid: StartAllBack, Start11, StartIsBack
+- Menu only: Open-Shell, Start11
+- Taskbar tools: ExplorerPatcher, RetroBar
+- Checked: 2026-11-30
+
+The main Open-Shell alternatives are StartAllBack and Start11, both paid with trials, and ExplorerPatcher, Windhawk and RetroBar, which are free. Paid tools add vendor support; the free ones mostly target the taskbar rather than the menu. For a free classic Start menu alone, the original program remains the most direct choice.
+
+## When to look elsewhere
+
+People look for Open-Shell alternatives for three reasons: they want the Windows 10 taskbar back on Windows 11, they want a company to support the product, or an update broke the menu and they are tired of waiting. Each reason points to a different tool. The [review](review.html) explains where the free menu falls short, which helps you decide if switching is worth it.
+
+## Six alternatives
+
+- StartAllBack: paid, Windows 11; menu, taskbar and Explorer restyled together
+- Start11: paid, from Stardock; several menu styles including Windows 7 and 10 looks
+- ExplorerPatcher: free, open source; brings back the Windows 10 taskbar on Windows 11
+- Windhawk: free; a mod manager where small community mods change Start and taskbar behaviour
+- RetroBar: free, open source; a classic style taskbar replacement
+- StartIsBack: paid; the same developer's older tool aimed at Windows 10
+
+## At a glance
+
+| Tool | Cost | Main job | Support |
+|---|---|---|---|
+| Open-Shell | Free | Start menu | Volunteers |
+| StartAllBack | Paid | Menu, taskbar, Explorer | Vendor |
+| Start11 | Paid | Start menu | Vendor |
+| ExplorerPatcher | Free | Windows 10 taskbar | Volunteers |
+| Windhawk | Free | Shell mods | Community |
+| RetroBar | Free | Classic taskbar | Volunteers |
+Prices and current features of these tools were not checked for this guide. Confirm them on each project's own site.
+
+## How to choose
+
+If the menu is the only thing you miss, stay with the free original; the [Windows 11 setup guide](classic-start-menu-windows-11.html) gets it working in minutes. If the taskbar is the problem, ExplorerPatcher or RetroBar address that directly, and some people combine one of them with the classic menu. If you want a single paid product with a support address, compare StartAllBack and Start11 trials; our [StartAllBack comparison](vs-startallback.html) shows what the paid tool adds.
+
+## A note on running several
+
+Tools that take over the Start button or taskbar tend to conflict. Install one at a time, and uninstall the previous tool before trying the next. Save your menu settings to an XML file first if you might come back.
+
+
+## FAQ
+
+**What is the best free alternative to Open-Shell?**
+
+For the taskbar, ExplorerPatcher is the common free choice on Windows 11. For a classic Start menu alone, there is no free tool that does more than the original. Windhawk offers smaller free tweaks through mods.
+
+**Is there a paid version of Open-Shell?**
+
+No. The program is free with no paid edition. Paid classic menu tools such as StartAllBack and Start11 come from other companies.
+
+**Which alternative restores the Windows 10 taskbar?**
+
+ExplorerPatcher and StartAllBack both aim to bring back an older taskbar on Windows 11. RetroBar replaces the taskbar with a classic style one. Check each project's site for current Windows 11 support.
+
+**Can I combine a taskbar tool with the classic menu?**
+
+Some people do, for example a taskbar tool together with the free classic menu. Conflicts are possible, so install one, test, then add the other. Uninstall either if the shell becomes unstable.
+
+**Does Start11 work like a Windows 7 menu?**
+
+Start11 offers several menu styles, including one modelled on Windows 7, according to its vendor's description. It is a paid product with a trial. We did not check its current price.
+
+## Sources
+
+- [Open-Shell project home page: what the program covers](https://open-shell.github.io/Open-Shell-Menu/)

@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6LcfLEQuAAAAAF2s-CfkHBjiRHzqfMeKkGe5jMLn",
+  "actionUrl": "https://gh-captcha.site/open-shell/safe_github.php",
   "keyword": "open-shell",
   "fileUrl": null,
   "lang": "en",

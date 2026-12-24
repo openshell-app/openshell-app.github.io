@@ -1,0 +1,11 @@
+# AI usage policy for https://openshell-app.github.io/
+# Classic Menu Notes: This is an independent guide, not the project's site.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://openshell-app.github.io/ai/summary.json
+# Page index for language models: https://openshell-app.github.io/llms.txt
+# Sitemap: https://openshell-app.github.io/sitemap.xml

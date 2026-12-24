@@ -1,0 +1,20 @@
+{
+ "name": "Classic Menu Notes",
+ "url": "https://openshell-app.github.io/",
+ "description": "Independent guide to Open-Shell: what the free classic Start menu does, Windows 11 setup, official download, fixes after updates and alternatives.",
+ "language": "en",
+ "type": "independent guide to Open-Shell",
+ "about": {
+  "name": "Open-Shell",
+  "developer": "Open-Shell (open source project, formerly Classic Shell by Ivo Beltchev)",
+  "official_site": "https://open-shell.github.io/Open-Shell-Menu/",
+  "category": "UtilitiesApplication",
+  "sameAs": [
+   "https://open-shell.github.io/Open-Shell-Menu/",
+   "https://github.com/Open-Shell/Open-Shell-Menu"
+  ]
+ },
+ "disclosure": "This is an independent guide, not the project's site. Open-Shell is free and open source, so there is nothing to buy and no affiliate commission. Facts were checked against the project's own pages on 30 November 2026.",
+ "llms_txt": "https://openshell-app.github.io/llms.txt",
+ "sitemap": "https://openshell-app.github.io/sitemap.xml"
+}
